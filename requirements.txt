@@ -1,0 +1,6 @@
+torch
+torch-directml
+gymnasium[atari,accept-rom-license]
+numpy
+matplotlib
+ipykernel
