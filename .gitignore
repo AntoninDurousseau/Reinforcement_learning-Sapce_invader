@@ -9,6 +9,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
+*.gitignore
 
 # Jupyter Notebook
 .ipynb_checkpoints/
